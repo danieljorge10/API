@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Receitas PWA</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="app">
+    <header>
+      <h1>Receitas Fácil</h1>
+      <p>Busque receitas usando uma API pública</p>
+    </header>
+
+    <section class="busca">
+      <input 
+        type="text" 
+        id="campoBusca" 
+        placeholder="Digite uma receita. Ex: chicken, pasta, cake"
+      >
+
+      <button id="btnBuscar">Buscar Receita</button>
+    </section>
+
+    <section id="loading" class="loading hidden">
+      <div class="spinner"></div>
+      <p>Carregando...</p>
+    </section>
+
+    <section id="erro" class="erro hidden"></section>
+
+    <section id="resultado" class="cards"></section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
